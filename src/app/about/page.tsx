@@ -12,11 +12,12 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   return (
-    <>
+    <div className="font-instrument">
       <AboutHero />
       <ValuesSection />
       <TimelineSection />
       <CTASection />
-    </>
+      <div className="font-label">Font: Instrument Sans</div>
+    </div>
   );
 }

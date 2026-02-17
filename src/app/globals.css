@@ -31,9 +31,9 @@
   --color-foreground: #0f0f0f;
   --color-muted: #737373;
 
-  /* Typography - Default to Geist */
-  --font-display: var(--font-geist), system-ui, sans-serif;
-  --font-body: var(--font-geist), system-ui, sans-serif;
+  /* Typography - Instrument Sans */
+  --font-display: var(--font-instrument), system-ui, sans-serif;
+  --font-body: var(--font-instrument), system-ui, sans-serif;
 
   /* Spacing & Sizing */
   --section-padding: clamp(4rem, 10vw, 8rem);
@@ -531,45 +531,3 @@ textarea::placeholder {
   color: var(--color-gray-400);
 }
 
-/* ========================================
-   Font Preview Classes
-   Each page uses a different font for comparison
-   ======================================== */
-
-/* Geist - Homepage (default) */
-.font-geist,
-.font-geist * {
-  font-family: var(--font-geist), system-ui, sans-serif !important;
-}
-
-/* Instrument Sans - About page */
-.font-instrument,
-.font-instrument * {
-  font-family: var(--font-instrument), system-ui, sans-serif !important;
-}
-
-/* Afacad - Services page */
-.font-afacad,
-.font-afacad * {
-  font-family: 'Afacad', system-ui, sans-serif !important;
-}
-
-/* Instrument Serif - Industries page (for contrast) */
-.font-instrument-serif,
-.font-instrument-serif * {
-  font-family: 'Instrument Serif', Georgia, serif !important;
-}
-
-/* Font preview label */
-.font-label {
-  position: fixed;
-  bottom: 20px;
-  right: 20px;
-  background: black;
-  color: white;
-  padding: 12px 20px;
-  font-size: 14px;
-  font-weight: 500;
-  z-index: 9999;
-  border-radius: 0;
-}

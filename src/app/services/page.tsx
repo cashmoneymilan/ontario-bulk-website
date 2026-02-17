@@ -69,7 +69,7 @@ const services = [
 
 export default function ServicesPage() {
   return (
-    <div className="font-afacad">
+    <>
       {/* Hero */}
       <section className="relative min-h-[50vh] flex items-center bg-black">
         <div
@@ -155,8 +155,6 @@ export default function ServicesPage() {
           </div>
         </div>
       </section>
-
-      <div className="font-label">Font: Afacad</div>
-    </div>
+    </>
   );
 }

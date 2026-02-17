@@ -121,7 +121,7 @@ const industries = [
 
 export default function IndustriesPage() {
   return (
-    <div className="font-instrument-serif">
+    <>
       {/* Hero */}
       <section className="relative min-h-[50vh] flex items-center bg-black">
         <div
@@ -250,8 +250,6 @@ export default function IndustriesPage() {
           </Link>
         </div>
       </section>
-
-      <div className="font-label">Font: Instrument Serif</div>
-    </div>
+    </>
   );
 }

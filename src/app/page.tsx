@@ -7,14 +7,13 @@ import { CTASection } from "@/components/sections/CTA";
 
 export default function HomePage() {
   return (
-    <div className="font-geist">
+    <>
       <Hero />
       <ServicesSection />
       <StatsSection />
       <AboutPreviewSection />
       <IndustriesSection />
       <CTASection />
-      <div className="font-label">Font: Geist</div>
-    </div>
+    </>
   );
 }
